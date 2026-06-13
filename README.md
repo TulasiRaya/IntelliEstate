@@ -85,7 +85,6 @@ IntelliEstate is an AI-powered real estate decision support platform built with 
 
 - Backend API: `http://localhost:8000`
 - Swagger docs: `http://localhost:8000/docs`
-- Redoc docs: `http://localhost:8000/redoc`
 - Frontend app: `http://localhost:5173`
 
 ## 🧩 API Endpoints
